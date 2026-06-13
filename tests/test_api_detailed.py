@@ -26,7 +26,7 @@ async def test_direct_langchain():
 
     for idx, api_key in enumerate(keys, 1):
         print(f"\n{'='*60}")
-        print(f"Testing API Key #{idx}: {api_key[:15]}...{api_key[-10:]}")
+        print(f"Testing API Key #{idx}: [REDACTED]")
         print(f"{'='*60}\n")
 
         for model in models_to_test:
